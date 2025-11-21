@@ -1,0 +1,33 @@
+<resources>
+    <string name="inv_title">Inventory</string>
+    <string name="inv_person_id_hint">Person ID</string>
+    <string name="inv_person_name_hint">Person Name</string>
+    <string name="inv_person_email_hint">Person Email</string>
+    <string name="inv_product_code_hint">Product Code</string>
+    <string name="inv_product_name_hint">Product Name</string>
+    <string name="inv_quantity_hint">Quantity</string>
+    <string name="inv_provider_hint">Provider</string>
+    <string name="inv_cost_per_unit_hint">Cost per unit</string>
+    <string name="inv_datetime_hint">Date and time (yyyy-MM-dd HH:mm)</string>
+    <string name="inv_btn_create">Create</string>
+    <string name="inv_btn_update">Update</string>
+    <string name="inv_btn_delete">Delete</string>
+    <string name="inv_message_save_success">Inventory saved successfully.</string>
+    <string name="inv_message_delete_success">Inventory deleted successfully.</string>
+    <string name="inv_message_duplicate_error">Duplicated product code and date/time.</string>
+    <string name="inv_message_select_item">Select an item first.</string>
+    <string name="inv_error_required">This field is required.</string>
+    <string name="inv_error_email">Invalid email format.</string>
+    <string name="inv_error_quantity">Quantity must be greater than zero.</string>
+    <string name="inv_error_cost">Cost per unit must be greater than zero.</string>
+    <string name="inv_error_datetime_format">Invalid date/time format.</string>
+    <string name="inv_error_datetime_future">Date/time cannot be in the future.</string>
+    <string name="inv_item_quantity_label">Qty: %1$d</string>
+    <string name="inv_item_cost_label">Cost: %1$.2f</string>
+    <string name="inv_datetime_format">yyyy-MM-dd HH:mm</string>
+    <string-array name="inv_provider_options">
+        <item>Provider A</item>
+        <item>Provider B</item>
+        <item>Provider C</item>
+    </string-array>
+</resources>
